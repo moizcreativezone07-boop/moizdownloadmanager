@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "MDM Smart Download Catcher",
+  "version": "1.2.0",
+  "description": "Send direct downloads and supported YouTube video URLs to MOIZ DOWNLOAD MANAGER.",
+  "permissions": ["downloads", "tabs", "notifications", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{"matches": ["https://www.youtube.com/*", "https://youtube.com/*"], "js": ["youtube.js"], "run_at": "document_idle"}],
+  "action": {"default_title": "Send current page to MDM", "default_icon": {"16":"icon16.png","48":"icon48.png","128":"icon128.png"}},
+  "icons": {"16":"icon16.png","48":"icon48.png","128":"icon128.png"}
+}

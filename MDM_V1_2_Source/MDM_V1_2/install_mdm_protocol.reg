@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\mdm]
+@="URL:MOIZ DOWNLOAD MANAGER Protocol"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\mdm\DefaultIcon]
+@="\"%LOCALAPPDATA%\Programs\MoizDownloadManager\MoizDownloadManager.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\mdm\shell\open\command]
+@="\"%LOCALAPPDATA%\Programs\MoizDownloadManager\MoizDownloadManager.exe\" \"%1\""
